@@ -16,3 +16,5 @@
 
 Записи слов: [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Записи обработаны, часть слов собрана из слогов.
 Голос предложений: Kokoro-82M (Apache 2.0).
+
+Сайт: https://nazerke-demeu.github.io/panda/
